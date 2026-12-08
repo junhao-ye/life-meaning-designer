@@ -1,19 +1,19 @@
-# Life Meaning Designer
+# 人生意義設計師
 
-English · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md)
+繁體中文 · [简体中文](README.zh-Hans.md) · [English](README.en.md) · [日本語](README.ja.md)
 
-An Agent Skill for noticing what makes everyday life feel meaningful and making room for more of those moments. It asks one question at a time, follows the details you share, and turns the conversation into a **Personal Meaning Design Handbook**.
+這項技能陪你留意日常中讓自己有所觸動的時刻，為更多這樣的時刻留一點空間。它每輪問一個問題，順著你提到的細節聊下去，最後寫成一份專屬的**《個人意義設計手冊》**。
 
-## Quick start
+## 快速開始
 
-1. Download this repository and follow the installation steps in the [English usage guide](docs/usage.en.md).
-2. In Codex, enter `$life-meaning-designer` to begin. You can specify the language of the interview and handbook in the same message.
-3. Allow about 20–30 minutes for four stages and six to nine main questions. The handbook ties your experiences to patterns, values, and small experiments you can try this month.
+1. 下載這個儲存庫，依[繁體中文使用說明書](docs/usage.zh-Hant.md)安裝。
+2. 在 Codex 聊天裡輸入 `$life-meaning-designer`。你可以在同一則訊息裡指定用繁體中文訪談和撰寫手冊。
+3. 留約二三十分鐘聊完四個階段、六到九個主問題。手冊會連起你在不同經驗中反覆做的選擇、看重的價值，以及這個月就能試的小行動。
 
-## Documentation
+## 文件
 
-- [Usage guide](docs/usage.en.md)
-- [Dialogue and handbook examples in Traditional Chinese](references/dialogue-examples.md)
-- [Skill instructions in Traditional Chinese](SKILL.md)
+- [使用說明書](docs/usage.zh-Hant.md)
+- [對話與手冊示例](references/dialogue-examples.md)
+- [技能指引](SKILL.md)
 
-The skill draws on Bill Burnett and Dave Evans’s *How to Live a Meaningful Life* and their work teaching life design at Stanford. [Source notes](SOURCES.md)
+方法參考比爾・博內特與戴夫・伊萬斯的《人生意義設計課》，以及兩人在史丹佛的人生設計教學。 [來源說明](SOURCES.md)

@@ -1,6 +1,6 @@
 # 人生意義設計師使用說明書
 
-[README](../README.zh-Hant.md) · [English](usage.en.md) · [简体中文](usage.zh-Hans.md) · 繁體中文 · [日本語](usage.ja.md)
+[README](../README.md) · [English](usage.en.md) · [简体中文](usage.zh-Hans.md) · 繁體中文 · [日本語](usage.ja.md)
 
 ## 安裝技能
 

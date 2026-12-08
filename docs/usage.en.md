@@ -1,6 +1,6 @@
 # Life Meaning Designer usage guide
 
-[README](../README.md) · English · [简体中文](usage.zh-Hans.md) · [繁體中文](usage.zh-Hant.md) · [日本語](usage.ja.md)
+[README](../README.en.md) · English · [简体中文](usage.zh-Hans.md) · [繁體中文](usage.zh-Hant.md) · [日本語](usage.ja.md)
 
 ## Install the skill
 
