@@ -1,6 +1,6 @@
 # 人生の意味をデザインする
 
-[English](README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · 日本語
+[繁體中文](README.md) · [简体中文](README.zh-Hans.md) · [English](README.en.md) · 日本語
 
 日常のどんな瞬間に心が動くのかを振り返り、そうした瞬間を少しずつ増やすための Agent Skill です。一度に一つずつ質問し、あなたが話した具体的な出来事をもとに、**あなただけの人生の意味デザイン・ハンドブック**を作ります。
 

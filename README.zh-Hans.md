@@ -1,6 +1,6 @@
 # 人生意义设计师
 
-[English](README.md) · 简体中文 · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md)
+[繁體中文](README.md) · 简体中文 · [English](README.en.md) · [日本語](README.ja.md)
 
 这项技能陪你留意日常中让自己有所触动的时刻，并为更多这样的时刻腾出空间。它每轮问一个问题，顺着你说起的细节聊下去，最后写成一份专属的**《个人意义设计手册》**。
 
