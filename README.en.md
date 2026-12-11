@@ -16,7 +16,12 @@ An Agent Skill for noticing what makes everyday life feel meaningful and making 
 
 ## Quick start
 
-1. Download this repository and follow the installation steps in the [English usage guide](docs/usage.en.md).
+1. Paste this command into a Codex chat to install the skill from GitHub.
+
+   ```text
+   $skill-installer --repo junhao-ye/life-meaning-designer --ref main --path . --name life-meaning-designer --method download
+   ```
+
 2. In Codex, enter `$life-meaning-designer` to begin. You can specify the language of the interview and handbook in the same message.
 3. Allow about 20–30 minutes for four stages and six to nine main questions. The handbook ties your experiences to patterns, values, and small experiments you can try this month.
 

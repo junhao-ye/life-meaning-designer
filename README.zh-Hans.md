@@ -16,7 +16,12 @@
 
 ## 快速开始
 
-1. 下载本仓库，按[简体中文使用说明书](docs/usage.zh-Hans.md)安装。
+1. 在 Codex 聊天中粘贴以下指令，从 GitHub 安装技能。
+
+   ```text
+   $skill-installer --repo junhao-ye/life-meaning-designer --ref main --path . --name life-meaning-designer --method download
+   ```
+
 2. 在 Codex 聊天里输入 `$life-meaning-designer`。你可以在同一条消息里指定访谈和手册使用简体中文。
 3. 留出约二三十分钟，聊完四个阶段、六到九个主问题。手册会从你讲过的经历里梳理反复出现的线索、重视的价值，以及本月就能尝试的小行动。
 

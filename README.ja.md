@@ -16,7 +16,12 @@
 
 ## すぐに始める
 
-1. このリポジトリをダウンロードし、[日本語の使い方ガイド](docs/usage.ja.md)に沿ってインストールします。
+1. Codex のチャットに次のコマンドを貼り付けて、GitHub からスキルをインストールします。
+
+   ```text
+   $skill-installer --repo junhao-ye/life-meaning-designer --ref main --path . --name life-meaning-designer --method download
+   ```
+
 2. Codex のチャットで `$life-meaning-designer` と入力します。同じメッセージで、対話とハンドブックに使う言語を指定できます。
 3. 目安は20〜30分です。四つの段階で六〜九問の主な質問に答えます。ハンドブックには、経験に共通するパターン、大切にしている価値観、今月試せる小さな工夫がまとまります。
 

@@ -16,7 +16,12 @@
 
 ## 快速開始
 
-1. 下載這個儲存庫，依[繁體中文使用說明書](docs/usage.zh-Hant.md)安裝。
+1. 在 Codex 聊天中貼上以下指令，從 GitHub 安裝技能。
+
+   ```text
+   $skill-installer --repo junhao-ye/life-meaning-designer --ref main --path . --name life-meaning-designer --method download
+   ```
+
 2. 在 Codex 聊天裡輸入 `$life-meaning-designer`。你可以在同一則訊息裡指定用繁體中文訪談和撰寫手冊。
 3. 留約二三十分鐘聊完四個階段、六到九個主問題。手冊會連起你在不同經驗中反覆做的選擇、看重的價值，以及這個月就能試的小行動。
 
