@@ -4,6 +4,16 @@
 
 An Agent Skill for noticing what makes everyday life feel meaningful and making room for more of those moments. It asks one question at a time, follows the details you share, and turns the conversation into a **Personal Meaning Design Handbook**.
 
+## Which skill fits your situation?
+
+| Dimension | [Life Designer](https://github.com/junhao-ye/life-designer/blob/main/README.en.md) | Life Meaning Designer |
+| --- | --- | --- |
+| When to use it | You want to change direction, compare possible ways to live, or decide what to test next. | You want to notice what already feels meaningful and make room for more of it in your current life. |
+| Where the interview starts | Assess health, work, play, and love, then identify the difficulty you most want to address. | Look back at the past week and talk through a small moment that still stays with you. |
+| What you explore | Separate current constraints from problems you can design for. Look at what work and life mean to you, where you find flow, and what gives you energy. | Look for meaning in wonder, alignment with your values, flow, and relationships where you grow together. Notice when those moments are easy to miss. |
+| What you take away | A *Personal Life Design Blueprint* with three five-year Odyssey Plans and questions to test for each. The Chinese edition runs 8,000–12,000 characters. | A *Personal Meaning Design Handbook* with everyday sources of meaning, a values compass, questions to live with, and relationships for growing together. The Chinese edition runs 5,000–7,000 characters. |
+| Next step | Take one small step this week, such as interviewing someone with relevant experience or arranging a hands-on trial lasting a day to a week. | Create one or two meaningful moments this month and try one to three exercises you can adapt to daily life. |
+
 ## Quick start
 
 1. Download this repository and follow the installation steps in the [English usage guide](docs/usage.en.md).
