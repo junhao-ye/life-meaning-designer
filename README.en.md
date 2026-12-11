@@ -14,6 +14,8 @@ An Agent Skill for noticing what makes everyday life feel meaningful and making 
 | What you take away | A *Personal Life Design Blueprint* with three five-year Odyssey Plans and questions to test for each. The Chinese edition runs 8,000–12,000 characters. | A *Personal Meaning Design Handbook* with everyday sources of meaning, a values compass, questions to live with, and relationships for growing together. The Chinese edition runs 5,000–7,000 characters. |
 | Next step | Take one small step this week, such as interviewing someone with relevant experience or arranging a hands-on trial lasting a day to a week. | Create one or two meaningful moments this month and try one to three exercises you can adapt to daily life. |
 
+If your request could fit either skill, the assistant asks one question about what you want to explore before starting the interview.
+
 ## Quick start
 
 1. Paste this command into a Codex chat to install the skill from GitHub.
@@ -24,6 +26,10 @@ An Agent Skill for noticing what makes everyday life feel meaningful and making 
 
 2. In Codex, enter `$life-meaning-designer` to begin. You can specify the language of the interview and handbook in the same message.
 3. Allow about 20–30 minutes for four stages and six to nine main questions. The handbook ties your experiences to patterns, values, and small experiments you can try this month.
+
+## One-page version
+
+At the start or partway through, say “I only have ten minutes” or “Give me the one-page version now.” It captures what you know, what to clarify, one next step, and where to pick up.
 
 ## Documentation
 
