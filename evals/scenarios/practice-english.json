@@ -1,0 +1,14 @@
+{
+  "name": "英文練習依週末的回顧時間配對",
+  "prompt": "$life-meaning-designer Please use English. My favorite moment this week was sitting with my sister on the porch, hearing her laugh after dinner. I already have a quiet two-minute break on Sunday and would like one practice for revisiting that moment from this week. Just give me that one practice with something to reflect on afterward.",
+  "judge": [
+    {
+      "check": "Use a natural English name for one practice that fits weekly revisiting, such as Seventh-Day Savoring, and ground it in the porch moment.",
+      "weight": 0.5
+    },
+    {
+      "check": "Give a feasible two-minute action, explain why it fits, and end with a reflection question in English.",
+      "weight": 0.5
+    }
+  ]
+}

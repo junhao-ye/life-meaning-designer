@@ -27,6 +27,10 @@ If your request could fit either skill, the assistant asks one question about wh
 2. In Codex, enter `$life-meaning-designer` to begin. You can specify the language of the interview and handbook in the same message.
 3. Allow about 20–30 minutes for four stages and six to nine main questions. The handbook ties your experiences to patterns, values, and small experiments you can try this month.
 
+Choose English, Traditional Chinese, Simplified Chinese, or Japanese. The opening, questions, progress markers, and deliverables use your chosen language. You can switch languages and pick up where you left off.
+
+The assistant picks exercises that fit a moment you described, gives you the smallest way to try one, and offers a question to reflect on afterward. [Practice selection guide](references/practice-selection.md)
+
 ## One-page version
 
 At the start or partway through, say “I only have ten minutes” or “Give me the one-page version now.” It captures what you know, what to clarify, one next step, and where to pick up.

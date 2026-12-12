@@ -22,6 +22,10 @@ $life-meaning-designer Interview me and write the handbook in English.
 
 The first question is about how you spent the past week. You can start with something as small as a brief exchange on your way home. Mentioning where you were, who was there, and what you noticed gives the assistant something specific to follow up on. If you pause, return to the same chat and say “Let’s pick up where we left off.”
 
+## Choose or change the language
+
+You can start with “Please use English for the interview and the final document.” Choose English, Traditional Chinese, Simplified Chinese, or Japanese for clarification, questions, progress markers, and both versions of the output. If you switch languages partway through, the assistant picks up at the same stage. You can also choose a different language just for the final document.
+
 ## Go through the interview
 
 Allow about 20–30 minutes. The assistant asks one question per reply, with six to nine main questions across four stages. Short follow-ups gather details as needed.
@@ -52,6 +56,12 @@ The Chinese-language handbook is designed to be 5,000–7,000 characters. Its ni
 - **Questions and relationships** gives you one or two questions to carry into everyday life and, where the interview surfaces suitable people, a simple way to start a conversation with one or two of them.
 
 Pick an experiment that fits an ordinary day. After trying it, notice what you remember or how you felt. Use that to decide whether to repeat it, change it, or try something else.
+
+## Pick a practice that fits your day
+
+The full handbook offers one to three practices and the one-page version offers one. Each ties back to a situation you described and gives you a small action and a question to reflect on.
+
+If you tend to multitask while washing dishes, try rinsing one bowl while noticing only the sound or temperature of the water. Afterward, ask yourself whether there was a moment you wanted to linger in. Use how it felt to adjust the next try. [Practice guide and names in four languages](../references/practice-selection.md)
 
 ## If the skill is missing
 
